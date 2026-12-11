@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>To-Do List</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header>
+        <h1>Today’s tasks</h1>
+        <p id="count" class="count" aria-live="polite">No tasks yet</p>
+      </header>
+
+      <form id="task-form" class="task-form" autocomplete="off">
+        <label for="task-input" class="visually-hidden">New task</label>
+        <input
+          id="task-input"
+          type="text"
+          placeholder="What needs doing?"
+          maxlength="120"
+          required
+        />
+        <button type="submit" id="add-btn">Add task</button>
+      </form>
+
+      <ul id="task-list" class="task-list"></ul>
+      <p id="empty" class="empty">Nothing here. Add your first task above.</p>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>

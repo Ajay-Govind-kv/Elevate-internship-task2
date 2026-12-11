@@ -1,0 +1,131 @@
+:root {
+  --paper: #f3f6f4;
+  --card: #ffffff;
+  --ink: #1d2b27;
+  --muted: #6b7c76;
+  --line: #d9e2de;
+  --accent: #1f7a5c;
+  --accent-dark: #17614a;
+  --danger: #b3382c;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  padding: 3rem 1rem;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: "Trebuchet MS", "Segoe UI", system-ui, sans-serif;
+}
+.app {
+  width: 100%;
+  max-width: 34rem;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 1.75rem;
+  align-self: flex-start;
+}
+h1 {
+  margin: 0;
+  font-size: 1.75rem;
+  letter-spacing: -0.01em;
+}
+.count {
+  margin: 0.25rem 0 1.25rem;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.task-form {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1.25rem;
+}
+.task-form input {
+  flex: 1;
+  min-width: 0;
+  padding: 0.7rem 0.85rem;
+  font: inherit;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+button {
+  font: inherit;
+  cursor: pointer;
+  border: 0;
+  border-radius: 8px;
+}
+#add-btn {
+  padding: 0.7rem 1.1rem;
+  background: var(--accent);
+  color: #fff;
+  font-weight: 600;
+}
+#add-btn:hover {
+  background: var(--accent-dark);
+}
+:focus-visible {
+  outline: 3px solid #7cc4a8;
+  outline-offset: 2px;
+}
+
+.task-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.task {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.75rem 0;
+  border-bottom: 1px solid var(--line);
+}
+.task:last-child {
+  border-bottom: 0;
+}
+.task input[type="checkbox"] {
+  width: 1.15rem;
+  height: 1.15rem;
+  accent-color: var(--accent);
+  cursor: pointer;
+}
+.task .text {
+  flex: 1;
+  overflow-wrap: anywhere;
+  cursor: pointer;
+}
+.task.completed .text {
+  text-decoration: line-through;
+  color: var(--muted);
+}
+.remove {
+  background: transparent;
+  color: var(--danger);
+  padding: 0.35rem 0.6rem;
+  font-size: 0.9rem;
+}
+.remove:hover {
+  background: #f8e4e1;
+}
+
+.empty {
+  color: var(--muted);
+  text-align: center;
+  margin: 1rem 0 0;
+}
+.empty[hidden] {
+  display: none;
+}
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+}
